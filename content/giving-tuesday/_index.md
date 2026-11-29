@@ -15,15 +15,16 @@ section:
   - id: muell
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009333/deepwave.org/Lastwagen_comp.webm
-    text: '<p>Die Plastikproduktion ist seit 1950 rasant angestiegen. Diese
-      Entwicklung ist folgenschwer: jährlich landen ca. 1,7 Millionen Tonnen
-      Plastikmüll im Meer. Allein heute haben wir in Deutschland <span
+    text: '<p>Die Plastikproduktion ist seit 1950 rasant angestiegen. Davon landen
+      jährlich ca. 1,7 Millionen Tonnen als Plastikmüll im Meer. Unser Lastwagen
+      hier braucht 1 Minute, inzwischen heißt es 1 Lastwagen alle 5 Minuten, der
+      Rest wartet in den Flüssen. Allein heute haben wir in Deutschland <span
       class="counter counter_plastik_h"></span> Einweg-Becher für Heißgetränke
-      weggeworfen.</p> <p>Die Verschmutzung der Ozeane ist eine massive
-      Bedrohung für viele Arten, auch für jene, die wir gerade erst entdecken.
-      Unzählige Tiere verwechseln den Abfall mit ihrer Nahrung und verenden
-      qualvoll. Mikroplastik ist ebenfalls problematisch, denn es lagert sich in
-      der Nahrungskette an.</p> <p><small>Quellen: OECD (2022), Ellen MacArthur
+      weggeworfen.</p> <p>Plastikmüll wirkt sich auf das ganze Ökosystem Meer
+      aus und ist eine massive Bedrohung für unzählige Arten, nicht nur für die
+      Tiere, die ihn mit ihrer Nahrung verwechseln und dabei qualvoll verenden.
+      Mikroplastik ist besonders problematisch, denn es lagert sich in der
+      Nahrungskette an.</p> <p><small>Quellen: OECD (2022), Ellen MacArthur
       Foundation (2016), <a
       href="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehrweg-statt-einweg-fuer-kaffee-co">Umweltbundesamt
       (2019)</a></small></p>'
