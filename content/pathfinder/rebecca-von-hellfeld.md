@@ -4,6 +4,9 @@ weight: 3
 draft: false
 photo: /pathfinder/assets/foto-rebecca.jpg
 photo_position: 50% 30%
+video: /pathfinder/assets/video-rebecca.mp4
+video_poster: /pathfinder/assets/poster-rebecca.jpg
+video_duration: '1:33'
 teaser: Ich wollte schon immer mit Meeressäugetieren arbeiten, aber so hatte ich mir das nicht vorgestellt…
 ansprechbar: true
 schwerpunkte:
