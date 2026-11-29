@@ -336,6 +336,14 @@
         .counter [data-numberanimate-pos="0"]{
             width: 0.28em !important;
         }
+        /* Tausendertrennzeichen, per Skript zwischen die Ziffern gesetzt */
+        .counter .tsep{
+            display: inline-block;
+            vertical-align: top;
+            width: 0.28em;
+            text-align: center;
+            overflow: hidden;
+        }
         #muell{
             background-image: url('https://www.deepwave.org/wp-content/uploads/2021/11/giving-tuesday_bg_01.jpg');
         }
@@ -812,12 +820,30 @@
                 return (Math.floor(passed * factor * decimals) / decimals).toFixed(places);
             }
 
+            /* Tausendertrennzeichen links vom Komma. Das Plugin
+               kennt nur Ziffern und Dezimalpunkt, deshalb stehen die Trenner als eigene
+               Elemente zwischen den Ziffern und werden nach jedem Schritt neu gesetzt. */
+            function separators() {
+                var h = $el.attr('data-numberanimate-characterheight') + 'px';
+                $el.find('.tsep').remove();
+                /* Position zählt ab dem Komma: 1 = Einer, 4 = Tausender, 7 = Millionen */
+                $el.find('[data-numberanimate-pos]').each(function() {
+                    var pos = $(this).attr('data-numberanimate-pos') * 1;
+                    if (pos > 3 && pos % 3 === 1) {
+                        $('<span class="tsep"></span>').text(comma ? '.' : ',')
+                            .css({ height: h, 'line-height': h })
+                            .insertAfter(this);
+                    }
+                });
+            }
+
             function update() {
                 var value = current();
                 if (value === shown) return;
                 shown = value;
                 /* Animation kürzer als der Takt, damit keine halb gerollten Ziffern stehen bleiben */
                 $el.numberAnimate('set', value, [100, 400, 100]);
+                separators();
             }
 
             $el.numberAnimate({ animationTimes: [100, 400, 100] });
