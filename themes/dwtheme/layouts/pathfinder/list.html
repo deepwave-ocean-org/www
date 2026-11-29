@@ -59,7 +59,7 @@
             {{ if $media }}
             {{ if .Params.video }}
             <a class="pf-media pf-media-video" href="{{ .Params.video }}" data-video="{{ .Params.video }}" data-poster="{{ with .Params.video_poster }}{{ partial "img/src" . }}{{ end }}" data-caption="Video von {{ .Title }}" aria-label="Video von {{ .Title }} abspielen">
-              {{ partial "pathfinder/avatar.html" (dict "page" . "class" "pf-media-img") }}
+              {{ partial "pathfinder/avatar.html" (dict "page" . "class" "pf-media-img" "poster" true) }}
               <span class="pf-media-shade"></span>
               <span class="pf-media-play" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1.5 L10 6 L2 10.5 Z"/></svg></span>
               {{ with .Params.video_duration }}<span class="pf-media-duration">{{ . }}</span>{{ end }}

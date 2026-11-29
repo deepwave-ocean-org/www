@@ -1,8 +1,15 @@
-{{- /* Eingabe: dict "page" Seite, "class" optionale Klasse. Foto, sonst Video-Poster, sonst Initialen. */ -}}
+{{- /* Eingabe: dict "page" Seite, "class" optionale Klasse, "poster" optional true. Normal: Foto, sonst Video-Poster, sonst Initialen. Mit "poster": Video-Poster, sonst wie normal. */ -}}
 {{- $p := .page -}}
 {{- $src := $p.Params.photo | default $p.Params.video_poster -}}
+{{- $pos := $p.Params.photo_position | default "50% 25%" -}}
+{{- $alt := printf "Foto von %s" $p.Title -}}
+{{- if and .poster $p.Params.video_poster -}}
+  {{- $src = $p.Params.video_poster -}}
+  {{- $pos = $p.Params.video_poster_position | default "50% 22%" -}}
+  {{- $alt = printf "Standbild aus dem Video von %s" $p.Title -}}
+{{- end -}}
 {{- if $src -}}
-<img class="pf-avatar-img {{ .class }}" src="{{ partial "img/src" $src }}" alt="Foto von {{ $p.Title }}" loading="lazy" style="object-position: {{ $p.Params.photo_position | default "50% 25%" | safeCSS }}">
+<img class="pf-avatar-img {{ .class }}" src="{{ partial "img/src" $src }}" alt="{{ $alt }}" loading="lazy" style="object-position: {{ $pos | safeCSS }}">
 {{- else -}}
 <span class="pf-avatar-initials {{ .class }}" aria-hidden="true">{{ range first 2 (split $p.Title " ") }}{{ substr . 0 1 }}{{ end }}</span>
 {{- end -}}
