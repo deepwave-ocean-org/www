@@ -15,10 +15,11 @@ section:
   - id: muell
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009333/deepwave.org/Lastwagen_comp.webm
-    text: '<p>Die Plastikproduktion ist seit 1950 rasant angestiegen. Davon landen
-      jährlich ca. 1,7 Millionen Tonnen als Plastikmüll im Meer. Unser Lastwagen
-      hier braucht 1 Minute, inzwischen heißt es 1 Lastwagen alle 5 Minuten, der
-      Rest wartet in den Flüssen. Allein heute haben wir in Deutschland <span
+    text: '<p>Die Plastikproduktion ist seit 1950 rasant angestiegen und steigt
+      weiter. Davon landen aktuell ca. 1,7 Millionen Tonnen als Plastikmüll im
+      Meer. Unser Lastwagen hier braucht 1 Minute pro Ladung, unser Ticker ist
+      auf 5 Minuten gestellt, weil wir inzwischen wissen, wieviel Müll in den
+      Flüssen hängenbleibt. Allein heute haben wir in Deutschland <span
       class="counter counter_plastik_h"></span> Einweg-Becher für Heißgetränke
       weggeworfen.</p> <p>Plastikmüll wirkt sich auf das ganze Ökosystem Meer
       aus und ist eine massive Bedrohung für unzählige Arten, nicht nur für die
