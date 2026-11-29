@@ -29,7 +29,7 @@ section:
       href="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehrweg-statt-einweg-fuer-kaffee-co">Umweltbundesamt
       (2019)</a></small></p>'
   - id: eis
-    heading: Seit Mitternacht sind ... Millionen Tonnen Eismeer geschmolzen
+    heading: Seit Mitternacht sind ... Millionen Tonnen Eis geschmolzen
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009337/deepwave.org/Eisbaer_comp.webm
     text: '<p>Seit den 1970er Jahren gehen die Eisflächen stark zurück. Dies ist vor
       allem an der maximalen Ausdehnung des Polareises während der Sommermonate
