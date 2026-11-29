@@ -332,6 +332,10 @@
             font-family: 'Arial'; /* Plugin assumes monospaced font for numbers */
             font-weight: 700;
         }
+        /* Komma schmal setzen: das Plugin gibt jedem Zeichen Ziffernbreite, Position 0 ist das Trennzeichen */
+        .counter [data-numberanimate-pos="0"]{
+            width: 0.28em !important;
+        }
         #muell{
             background-image: url('https://www.deepwave.org/wp-content/uploads/2021/11/giving-tuesday_bg_01.jpg');
         }
@@ -795,44 +799,42 @@
     (function($) {
         $(document).ready(function(){
             
-        function counter_start($el, start, factor, prefix, postfix, decimals) {
-            var paramURL = window.location.search.substring(0);
-            start = (start * decimals | 0) / decimals;
-			var dec = Math.log10(decimals);
-            $el.numberAnimate({
-                    animationTimes: [100, 100, 100]
-                });
-			$el.numberAnimate('set', start, [100, 100, 100]);
+        /* Stand seit lokaler Mitternacht, bei jedem Tick neu aus der Uhr berechnet.
+           factor = Einheiten pro Sekunde, decimals = 1, 10 oder 100 */
+        function counter_start($el, factor, decimals) {
+            var comma = !~window.location.search.indexOf("?lang=en");
+            var places = Math.log10(decimals);
+            var shown;
+
+            function current() {
+                var now = Date.now();
+                var passed = (now - new Date(now).setHours(0,0,0,0)) / 1000;
+                return (Math.floor(passed * factor * decimals) / decimals).toFixed(places);
+            }
+
+            function update() {
+                var value = current();
+                if (value === shown) return;
+                shown = value;
+                /* Animation kürzer als der Takt, damit keine halb gerollten Ziffern stehen bleiben */
+                $el.numberAnimate('set', value, [100, 400, 100]);
+            }
+
+            $el.numberAnimate({ animationTimes: [100, 400, 100] });
+            update();
 
             /* -- Ändert den Punkt zum Komma, aber nur im Deutschen --*/
-            setTimeout(
-                  function() {
-					  if (!(~paramURL.indexOf("?lang=en")))  {$el.find('div div').html($el.find('div div').first().html().replace(/\./g, ','))};
-				  }, 
-            1000);
+            setTimeout(function() {
+                if (comma) { $el.find('div div').html($el.find('div div').first().html().replace(/\./g, ',')) };
+            }, 1000);
 
-            function const_update() {
-                var value;
-                var animDuration = (1 / factor ) * (1000 / decimals) | 0;
-                setInterval(function update() {
-                  value = (($el.numberAnimate('val') * 1 + (1 / decimals)) * decimals | 0 ) / decimals;
-				  value = (dec != 0) ? value.toFixed(dec) : value;
-					
-                  $el.numberAnimate('set', value, [100, animDuration, 100]);
-                  return update;
-                }(), animDuration);
-            };
-            setTimeout(const_update, 4000);
-		}
-        
+            setInterval(update, 1000);
+            /* sofort nachziehen, wenn der Tab wieder sichtbar wird */
+            document.addEventListener('visibilitychange', function() {
+                if (!document.hidden) update();
+            });
+        }
 
-		var dateMidnight = new Date().setHours(0,0,0,0) / 1000 | 0;
-		var dateNow = Date.now() / 1000 | 0;
-		var timePassed = dateNow - dateMidnight;
-
-		function getStartNum(factor) {
-			return timePassed*factor;
-		}
  		{{ with .Params }} 
 		var f_plastik = {{ .f_plastik }} /60;
 		var f_plastik_h = {{ .f_plastik_h }} /3600;
@@ -842,26 +844,26 @@
 		var f_art_g = {{ .f_art_g }} /60 // edit fg 221126 0.6/60;
 		{{ end }}
         /* 
-            counter_start(element, Anfangswert Uhrzeit jetzt, Zähl-Ratio, '', '', log10(Anzahl Nachkommastellen))	
+            counter_start(element, Einheiten pro Sekunde, Nachkommastellen als 1, 10 oder 100)	
         */
         
 		$('.counter_muell').each(function() {
-			counter_start($(this), getStartNum(f_plastik), f_plastik , '', '', 1);
+			counter_start($(this), f_plastik, 1);
 		})
 		$('.counter_plastik_h').each(function() {
-			counter_start($(this), getStartNum(f_plastik_h), f_plastik_h , '', '', 1);
+			counter_start($(this), f_plastik_h, 1);
 		})
 		$('.counter_eis').each(function() {
-			counter_start($(this), getStartNum(f_eis), f_eis, '', '', 10);
+			counter_start($(this), f_eis, 10);
 		})
 		$('.counter_eis_g').each(function() {
-			counter_start($(this), getStartNum(f_eis_g), f_eis_g, '', '', 10);
+			counter_start($(this), f_eis_g, 10);
 		})
 		$('.counter_arten').each(function() {
-			counter_start($(this), getStartNum(f_art), f_art, '', '', 100);
+			counter_start($(this), f_art, 100);
 		})
 		$('.counter_arten_kg').each(function() {
-			counter_start($(this), getStartNum(f_art_g), f_art_g, '', '', 100);
+			counter_start($(this), f_art_g, 100);
 		})
 	});
     })(jQuery);

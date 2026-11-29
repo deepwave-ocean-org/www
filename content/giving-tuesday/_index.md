@@ -27,9 +27,9 @@ section:
       unzählige Arten, nicht nur für die Tiere, die ihn mit ihrer Nahrung
       verwechseln und dabei qualvoll verenden. Mikroplastik ist besonders
       problematisch, denn es lagert sich in der Nahrungskette an.</p>
-      <p><small>Quellen: OECD (2022), Ellen MacArthur Foundation (2016), <a
+      <p><small>Ausgehend von 15 Tonnen Ladung pro Lkw. Quellen: OECD (2022, Plastik im Meer), Ellen MacArthur Foundation (2016, frühere Schätzung), <a
       href="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehrweg-statt-einweg-fuer-kaffee-co">Umweltbundesamt
-      (2019)</a></small></p>'
+      (2019, Einweg-Becher)</a></small></p>'
   - id: eis
     heading: Seit Mitternacht sind ... Millionen Tonnen Eis geschmolzen
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009337/deepwave.org/Eisbaer_comp.webm
