@@ -48,17 +48,18 @@ section:
     heading: Seit Mitternacht hätten wir ... neue Arten entdeckt
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009339/deepwave.org/Fische_comp.webm
     text: '<p>Jedes Jahr entdecken wir mehr als 16.000 neue Arten auf diesem Blauen
-      Planeten. Ob im Regenwald, Wüsten, den heimischen Wiesen oder in der
-      Tiefsee, es gibt noch überall unentdeckte Lebensweisen. Doch einige davon
-      werden wir nie zu Gesicht bekommen. Fast alle Arten sind durch
-      Klimawandel, schwindende Lebensräume, Überfischung, Verschmutzung und
-      Urbanisierung unter extremem Stress, laut dem Weltbiodiversitätsrat IPBES
-      sind 1 Million der 8 Millionen geschätzten Arten vom Aussterben bedroht.
-      Doch in der Tiefsee gehen wir einen Schritt weiter. Dort werden unbekannte
-      Arten einfach als Beifang deklariert. Allein heute wurden durch deutsche
-      Fischer <span class="counter counter_arten_kg"></span> kg Rotbarsch
-      angelandet – größtenteils durch Grundschleppnetze.</p> <p><small>Quellen:
-      <a href="https://doi.org/10.1126/sciadv.adz3071">Wiens (2025)</a>, IPBES
+      Planeten. Ob im Regenwald, in den Wüsten, den heimischen Wiesen oder in
+      der Tiefsee, überall gibt es noch unentdeckte Lebensweisen. Einige davon
+      werden wir allerdings nie zu Gesicht bekommen. Weil wir sie vorher
+      ausgerottet haben werden. Fast alle Arten sind durch die Erderhitzung,
+      schwindende Lebensräume, Überfischung, Verschmutzung und Urbanisierung
+      unter extremem Stress. In der Tiefsee gehen wir einen Schritt weiter.
+      Abgesehen vom geplanten Tiefseebergbau in diesem hochsensiblen Habitat,
+      werden dort unbekannte Arten einfach als Beifang deklariert. Allein heute
+      wurden durch deutsche Fischer <span class="counter
+      counter_arten_kg"></span> kg Rotbarsch angelandet – größtenteils durch
+      Grundschleppnetze.</p> <p><small>Quellen: <a
+      href="https://doi.org/10.1126/sciadv.adz3071">Wiens (2025)</a>, IPBES
       (2019), <a
       href="https://www.ble.de/SharedDocs/Downloads/DE/Fischerei/Fischwirtschaft/Anlandestatistik2024.pdf?__blob=publicationFile&v=2">BLE
       (2024)</a></small></p>'
