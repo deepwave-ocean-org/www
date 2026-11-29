@@ -16,17 +16,18 @@ section:
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
     gif: https://res.cloudinary.com/deepwave-org/video/upload/v1764009333/deepwave.org/Lastwagen_comp.webm
     text: '<p>Die Plastikproduktion ist seit 1950 rasant angestiegen und steigt
-      weiter. Davon landen aktuell ca. 1,7 Millionen Tonnen als Plastikmüll im
-      Meer. Unser Lastwagen hier braucht 1 Minute pro Ladung, unser Ticker ist
-      auf 5 Minuten gestellt, weil wir inzwischen wissen, wieviel Müll in den
-      Flüssen hängenbleibt. Allein heute haben wir in Deutschland <span
-      class="counter counter_plastik_h"></span> Einweg-Becher für Heißgetränke
-      weggeworfen.</p> <p>Plastikmüll wirkt sich auf das ganze Ökosystem Meer
-      aus und ist eine massive Bedrohung für unzählige Arten, nicht nur für die
-      Tiere, die ihn mit ihrer Nahrung verwechseln und dabei qualvoll verenden.
-      Mikroplastik ist besonders problematisch, denn es lagert sich in der
-      Nahrungskette an.</p> <p><small>Quellen: OECD (2022), Ellen MacArthur
-      Foundation (2016), <a
+      weiter. Davon landen aktuell jährlich ca. 1,7 Millionen Tonnen als
+      Plastikmüll im Meer. Unser Lastwagen hier braucht 1 Minute pro Ladung,
+      unser Ticker ist auf 5 Minuten gestellt, weil wir inzwischen mehr darüber
+      wissen, wieviel Müll in den Flüssen hängenbleibt. Besonders häufig werden
+      an Europas Stränden und in den Meeren Einwegbecher gefunden. Allein heute
+      haben wir in Deutschland <span class="counter counter_plastik_h"></span>
+      Einweg-Becher für Heißgetränke weggeworfen.</p> <p>Plastikmüll wirkt sich
+      auf das ganze Ökosystem Meer aus und ist eine massive Bedrohung für
+      unzählige Arten, nicht nur für die Tiere, die ihn mit ihrer Nahrung
+      verwechseln und dabei qualvoll verenden. Mikroplastik ist besonders
+      problematisch, denn es lagert sich in der Nahrungskette an.</p>
+      <p><small>Quellen: OECD (2022), Ellen MacArthur Foundation (2016), <a
       href="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehrweg-statt-einweg-fuer-kaffee-co">Umweltbundesamt
       (2019)</a></small></p>'
   - id: eis
