@@ -136,7 +136,7 @@ zeugen:
 
 Der DEEPWAVE Meeresschutz-Pfadfinder
 
-Hier seht ihr unser Team, wie es diese Fragen beantwortet: Was muss ich machen, um mich so wie ihr für die Meere einsetzen zu können? Was soll ich dafür studieren? Muss ich überhaupt studieren? Und wenn ja wo? Direkt am Meer? Was kann ich in meinem Gap Year als Vorbereitung machen? Kann ich Meeresforscher:in werden, wenn ich auf Schiffen seekrank werde? Wie kann ich mich in meinem Biologiestudium auf Meeresbiologie spezialisieren? Was kommt nach dem Master? Die Promotion? Oder etwas ganz anderes? Mit Haien tauchen? Und was muss ich studieren, wenn ich mich für Ocean Governance interessiere?
+Hier seht ihr unser Team, wie es Fragen beantwortet wie: *Was muss ich machen, um mich so wie ihr für die Meere einsetzen zu können? Was soll ich dafür studieren? Muss ich überhaupt studieren? Und wenn ja wo? Direkt am Meer? Was kann ich in meinem Gap Year als Vorbereitung machen? Kann ich Meeresforscher:in werden, wenn ich auf Schiffen seekrank werde? Wie kann ich mich in meinem Biologiestudium auf Meeresbiologie spezialisieren? Was kommt nach dem Master? Die Promotion? Oder etwas ganz anderes? Mit Haien tauchen? Und was muss ich studieren, wenn ich mich für Ocean Governance interessiere?*
 
 Wer sich schon einmal auf diese Suche begeben hat, wird feststellen, dass es so etwas wie einen Studiengang „Meeresschutz“ nicht gibt. Also haben wir uns hingesetzt und all die verschiedenen Wege in unserem Team gesammelt und daraus ein nützliches Tool gebaut. Und ja: Es sind viele und ganz unterschiedliche Pfade, überraschende, abenteuerliche, zielstrebige oder mit Umwegen gespickte, die alle zum Ziel führen. Oder zu einem anderen Ziel, das noch viel besser passt als das ursprünglich gesetzte.
 
