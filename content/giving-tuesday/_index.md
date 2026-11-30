@@ -9,7 +9,7 @@ f_eis: 2.28
 f_eis_g: 14.8
 f_art: 0.0305
 f_art_g: 1.87
-video: https://www.youtube.com/embed/TTvLqUCDrbE?si=U1gEcdAjLQitI2-c
+video:
 section:
   - id: muell
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
@@ -132,7 +132,9 @@ zeugen:
         title: Doktor der Aquatischen Toxikologie,<br>unterstützt DEEPWAVE mit Wissen
           und Zeit
 ---
-Der [DEEPWAVE Meeresschutz-Pfadfinder](https://www.deepwave.org/pathfinder)
+![](https://res.cloudinary.com/deepwave-org/deepwave.org/DEEPWAVE_Team1_j3u04h.jpg)
+
+### Der [DEEPWAVE Meeresschutz-Pfadfinder](https://www.deepwave.org/pathfinder)
 
 Hier seht ihr unser Team, wie es diese Fragen beantwortet: Was muss ich machen, um mich so wie ihr für die Meere einsetzen zu können? Was soll ich dafür studieren? Muss ich überhaupt studieren? Und wenn ja wo? Direkt am Meer? Was kann ich in meinem Gap Year als Vorbereitung machen? Kann ich Meeresforscher:in werden, wenn ich auf Schiffen seekrank werde? Wie kann ich mich in meinem Biologiestudium auf Meeresbiologie spezialisieren? Was kommt nach dem Master? Die Promotion? Oder etwas ganz anderes? Mit Haien tauchen? Und was muss ich studieren, wenn ich mich für Ocean Governance interessiere?
 
