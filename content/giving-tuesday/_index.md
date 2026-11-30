@@ -9,7 +9,7 @@ f_eis: 2.28
 f_eis_g: 14.8
 f_art: 0.0305
 f_art_g: 1.87
-video:
+video: https://res.cloudinary.com/deepwave-org/deepwave.org/DEEPWAVE_Team1_j3u04h.jpg
 section:
   - id: muell
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
@@ -134,12 +134,12 @@ zeugen:
 ---
 ![](https://res.cloudinary.com/deepwave-org/deepwave.org/DEEPWAVE_Team1_j3u04h.jpg)
 
-### Der [DEEPWAVE Meeresschutz-Pfadfinder](https://www.deepwave.org/pathfinder)
+Der DEEPWAVE Meeresschutz-Pfadfinder
 
 Hier seht ihr unser Team, wie es diese Fragen beantwortet: Was muss ich machen, um mich so wie ihr für die Meere einsetzen zu können? Was soll ich dafür studieren? Muss ich überhaupt studieren? Und wenn ja wo? Direkt am Meer? Was kann ich in meinem Gap Year als Vorbereitung machen? Kann ich Meeresforscher:in werden, wenn ich auf Schiffen seekrank werde? Wie kann ich mich in meinem Biologiestudium auf Meeresbiologie spezialisieren? Was kommt nach dem Master? Die Promotion? Oder etwas ganz anderes? Mit Haien tauchen? Und was muss ich studieren, wenn ich mich für Ocean Governance interessiere?
 
 Wer sich schon einmal auf diese Suche begeben hat, wird feststellen, dass es so etwas wie einen Studiengang „Meeresschutz“ nicht gibt. Also haben wir uns hingesetzt und all die verschiedenen Wege in unserem Team gesammelt und daraus ein nützliches Tool gebaut. Und ja: Es sind viele und ganz unterschiedliche Pfade, überraschende, abenteuerliche, zielstrebige oder mit Umwegen gespickte, die alle zum Ziel führen. Oder zu einem anderen Ziel, das noch viel besser passt als das ursprünglich gesetzte.
 
-Das Besondere an unserem **Meeresschutz-Pfadfinder**, ist, dass unsere Teamler:innen ganz persönlich von ihrem eigenen Weg erzählen und auch als Ansprechpartner:innen zur Verfügung stehen.<br><br>Damit jede:r den Weg zum Meeresschutz finden kann, der zu ihr oder ihm passt.
+Das Besondere an unserem [**DEEPWAVE** **Meeresschutz-Pfadfinder**](https://www.deepwave.org/pathfinder), ist, dass unsere Teamler:innen ganz persönlich von ihrem eigenen Weg erzählen und auch als Ansprechpartner:innen zur Verfügung stehen.<br><br>Damit jede:r den Weg zum Meeresschutz finden kann, der zu ihr oder ihm passt.
 
 &nbsp;
