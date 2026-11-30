@@ -138,6 +138,6 @@ Hier seht ihr unser Team, wie es Fragen beantwortet wie: *Was muss ich machen, u
 
 Wer sich schon einmal auf diese Suche begeben hat, wird feststellen, dass es so etwas wie einen Studiengang „Meeresschutz“ nicht gibt. Also haben wir uns hingesetzt und all die verschiedenen Wege in unserem Team gesammelt und daraus ein nützliches Tool gebaut. Und ja: Es sind viele und ganz unterschiedliche Pfade, überraschende, abenteuerliche, zielstrebige oder mit Umwegen gespickte, die alle zum Ziel führen. Oder zu einem anderen Ziel, das noch viel besser passt als das ursprünglich gesetzte.
 
-Das Besondere an unserem [**DEEPWAVE** **Meeresschutz-Pfadfinder**](https://www.deepwave.org/pathfinder), ist, dass unsere Teamler:innen ganz persönlich von ihrem eigenen Weg erzählen und auch als Ansprechpartner:innen zur Verfügung stehen.<br><br>Damit jede:r den Weg zum Meeresschutz finden kann, der zu ihr oder ihm passt.
+Das Besondere an unserem [**DEEPWAVE** **Meeresschutz-Pfadfinder**](https://www.deepwave.org/pathfinder) ist, dass unsere Teamler:innen ganz persönlich von ihrem eigenen Weg erzählen und auch als Ansprechpartner:innen zur Verfügung stehen.<br><br>Damit jede:r den Weg zum Meeresschutz finden kann, der zu ihr oder ihm passt.
 
 &nbsp;
