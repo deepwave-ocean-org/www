@@ -10,7 +10,7 @@ f_eis: 2.28
 f_eis_g: 14.8
 f_art: 0.0305
 f_art_g: 1.87
-video: https://www.youtube.com/embed/TTvLqUCDrbE?si=U1gEcdAjLQitI2-c
+video: https://res.cloudinary.com/deepwave-org/deepwave.org/DEEPWAVE_Team1_j3u04h.jpg
 section:
   - id: muell
     heading: Seit Mitternacht haben wir ... Lastwagen Müll im Meer entladen
