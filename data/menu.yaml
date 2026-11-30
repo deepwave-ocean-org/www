@@ -40,6 +40,8 @@ main:
         url: /projekte/filmfestival/
       - title: Meeresfibel
         url: /projekte/meeresfibel/
+      - title: Pfadfinder
+        url: /pathfinder/
   - title: Longreads
     url: /longreads/
   - title: Archiv
